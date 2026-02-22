@@ -6,6 +6,7 @@
 
 💟I love playing the guitar and taking my dog for a walk
 
+[![Fernanda's GitHub stats](https://github-readme-stats.vercel.app/api?username=nandaferreira)](https://github.com/nandaferreira/github-readme-stats)
 <div>
   <a href="https://github.com/nandaferreira">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=nandaferreira&show_icons=true&theme=dracula&include_all_commits=true&count_private=true" />
