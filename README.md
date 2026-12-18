@@ -1,6 +1,7 @@
 # hi, i'm Fernanda
 
 🎓 majoring in computer science at Universidade Federal de Uberlândia
+
 💟 i love playing the guitar and taking my dog for a walk
 
 <div>
