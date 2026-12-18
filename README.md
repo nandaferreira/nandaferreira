@@ -1,10 +1,7 @@
-# Hi! I'm Fernanda
+# hi, i'm Fernanda
 
-🎓 Currently majoring in Computer Science at Universidade Federal de Uberlândia
-
-👩‍💻I'm studying C
-
-💟I love playing the guitar and taking my dog for a walk
+🎓 majoring in computer science at Universidade Federal de Uberlândia
+💟 i love playing the guitar and taking my dog for a walk
 
 <div>
   <a href="https://github.com/nandaferreira">  
